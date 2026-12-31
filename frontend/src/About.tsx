@@ -31,7 +31,7 @@ export function Credits() {
             <Reference href={`https://github.com/Naman-Vasudev/LapRewind/issues/new?body=${bugDetails}`}>Report a bug</Reference>
             <Reference href="https://github.com/sponsors/Naman-Vasudev">Sponsor</Reference>
             <Reference href="https://www.linkedin.com/in/naman-vasudev/">LinkedIn</Reference>
-            <Reference href="https://github.com/naman-vasudev">GitHub</Reference>
+            <Reference href="https://github.com/Naman-Vasudev/LapRewind">GitHub repository</Reference>
           </div>
         </div>
         <div>
@@ -149,4 +149,5 @@ export function Credits() {
     </div>
   );
 }
+
 

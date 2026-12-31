@@ -73,6 +73,7 @@ export function PublicLibrary({
               {t}
             </button>
           ))}
+          <a href="https://github.com/Naman-Vasudev/LapRewind" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
         <a
           onClick={recordClick}
@@ -175,3 +176,4 @@ export function PublicLibrary({
   );
 }
 import "./community.css";
+

@@ -130,3 +130,16 @@
     padding: 0 5px;
   }
 }
+.publicHub .publicLinks a {
+  display: inline-flex;
+  align-items: center;
+  color: #e6e7ec;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+.publicHub .publicLinks a:is(:hover,:focus-visible) { color: white; border-color: #ff4935; }
+@media (max-width: 480px) {
+  .publicHub .publicLinks :is(button,a) { padding-inline: 0; font-size: clamp(12px, 3.7vw, 16px); white-space: nowrap; }
+}

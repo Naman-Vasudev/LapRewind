@@ -1,8 +1,32 @@
 # LapRewind
 
-[Try LapRewind](https://laprewind.pages.dev/) · [Sponsor the project](https://github.com/sponsors/Naman-Vasudev) · [Report an issue](https://github.com/Naman-Vasudev/LapRewind/issues)
+[**Open LapRewind**](https://laprewind.pages.dev/) · [Replay the lap 57 battle](https://laprewind.pages.dev/?race=2026_23&driver=VER&t=5131) · [Contribute](CONTRIBUTING.md) · [Sponsor](https://github.com/sponsors/Naman-Vasudev)
 
-I built LapRewind to watch a race from one driver's perspective, rewind an overtake and switch to the other car. The viewer reconstructs completed races in 3D from historical telemetry. Positions, intervals and pit paths are approximate.
+LapRewind reconstructs completed Grands Prix in an interactive 3D viewer. Follow a driver down the straight, rewind five seconds and watch the same pass from trackside.
+
+[![Two cars racing side by side at Abu Dhabi in Trackside view](docs/trackside.jpg)](https://laprewind.pages.dev/?race=2026_23&driver=VER&t=5131)
+
+## Explore a replay
+
+| Feature | What you can do |
+| --- | --- |
+| Race library | Start a prepared race instantly or request an available historical race from the on-demand archive. |
+| Camera controls | Switch between Orbit, Chase, Close Chase, T-Cam and Trackside. |
+| Driver telemetry | Select a driver to follow speed, gear, RPM, throttle, braking, DRS and tyre information. |
+| Timeline | Jump to an event, compare drivers, revisit battles or change playback speed to 1×, 2× or 4×. |
+| Race context | Follow race control messages, flags, weather, pit stops and text commentary. |
+| Sound | Hear a procedural V6 engine driven by the selected car’s telemetry. |
+| Results | Review the classification and changes to driver and constructor standings when supplied. |
+
+**Try it:** Open the [Abu Dhabi replay](https://laprewind.pages.dev/?race=2026_23&driver=VER&t=5131), press **C** to change cameras and **Space** to play. Use **←** or **→** to move five seconds at a time. Press **?** for help.
+
+| Race library | Chase camera |
+| --- | --- |
+| ![Instant replay library and season filter](docs/library.jpg) | ![Verstappen following Piastri in Chase Cam](docs/chase.jpg) |
+| **Orbit view** | **Pit lane** |
+| ![Circuit overview and leaderboard](docs/orbit.jpg) | ![Pit lane and driver telemetry during a stop](docs/pit.jpg) |
+
+The viewer uses historical telemetry. Car positions, gaps and pit paths are estimates. Audio and commentary are generated. The hosted library can differ from a fresh local install.
 
 ## Run a replay locally
 
@@ -39,3 +63,11 @@ Run `npm test` in frontend, `python -m unittest discover` in backend with the vi
 Shanghai pit geometry uses OpenStreetMap ways 107371147 and 107371138, © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See the [software notices](frontend/public/licenses.txt) and [Titillium Web licence](frontend/public/Titillium-Web-LICENSE.txt). Third-party materials retain their own terms. This repository grants no rights to provider data or third-party marks.
 
 LapRewind is an independent fan project, unaffiliated with Formula 1, the FIA, teams or drivers.
+
+## Contribute
+
+Start with the [contribution guide](CONTRIBUTING.md), [report a bug](https://github.com/Naman-Vasudev/LapRewind/issues/new/choose) or suggest a feature. For sensitive reports, see [Security](SECURITY.md).
+
+## Licence
+
+Copyright © 2026 Naman Vasudev. Original LapRewind source code is available under the [GNU Affero General Public License version 3 only](LICENSE) (`AGPL-3.0-only`). If you modify the program and make it available over a network, offer its users the corresponding source as described in section 13. Third-party software, data and fonts retain their respective terms. This licence grants no trademark rights or official endorsement.
