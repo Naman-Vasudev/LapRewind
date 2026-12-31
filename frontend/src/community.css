@@ -1,0 +1,132 @@
+.publicHub .publicLinks {
+  display: flex;
+  align-self: stretch;
+  align-items: stretch;
+  gap: clamp(12px, 2vw, 34px);
+}
+.publicHub .publicLinks button {
+  border: 0;
+  background: none;
+  color: #bfc0c6;
+  font-size: 16px;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  padding: 0 3px;
+  height: auto;
+}
+.publicHub .publicLinks button:hover,
+.publicHub .publicLinks button[aria-pressed="true"] {
+  color: white;
+  border-color: #ff4935;
+}
+.publicHub .requestLink {
+  background: transparent;
+  border: 0;
+  color: #76edc1;
+  padding: 10px 0;
+  height: auto;
+  font-size: 16px;
+  white-space: normal;
+}
+.requestPanel {
+  padding: 32px 0;
+}
+.requestPanel h1 {
+  font-size: clamp(32px, 4vw, 46px);
+  margin: 0;
+}
+.requestPanel p {
+  color: #c8c9d1;
+  max-width: 68ch;
+  line-height: 1.5;
+}
+.pollGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 24px;
+}
+.pollGrid article {
+  padding: clamp(14px, 2.5vw, 30px);
+  background: #1c1c21;
+  border: 1px solid #34343c;
+  border-radius: 14px;
+  min-width: 0;
+}
+.pollGrid h2 {
+  margin: 0 0 18px;
+}
+.pollGrid input,
+.pollGrid select {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  background: #101015;
+  color: white;
+  border: 1px solid #464650;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 10px 0;
+}
+.pollGrid select {
+  height: 46px;
+}
+.pollGrid option {
+  padding: 6px;
+}
+.pollGrid option:checked {
+  background: #41434a;
+  color: #fff;
+}
+.pollGrid .voteAction {
+  background: #d32e1a;
+  color: white;
+  padding: 10px 18px;
+  font-size: 16px;
+  height: auto;
+}
+.voteRow {
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 2px solid #34343c;
+}
+.voteRow b {
+  white-space: nowrap;
+}
+.voteRow i {
+  position: absolute;
+  bottom: -2px;
+  height: 2px;
+  background: #ff4935;
+  left: 0;
+}
+@media (max-width: 880px) {
+  .publicHub nav {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 14px;
+  }
+  .publicHub .publicLinks {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    height: 48px;
+    gap: 0;
+  }
+  .pollGrid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 400px) {
+  .publicHub nav strong {
+    font-size: 17px;
+  }
+  .publicHub .publicCoffee {
+    font-size: 13px;
+    padding: 0 5px;
+  }
+}

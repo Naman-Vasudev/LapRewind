@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+numpy
+pandas
+requests>=2.31
+scipy

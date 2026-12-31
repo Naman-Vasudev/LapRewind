@@ -1,0 +1,286 @@
+﻿* {
+  box-sizing: border-box;
+}
+body {
+  background: #090f19;
+  color: #edf3ff;
+  font:
+    600 13px Arial,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main,
+article {
+  height: 100dvh;
+  background: radial-gradient(ellipse at 56% 44%, #192639, #080e17 80%);
+  overflow: hidden;
+  position: relative;
+}
+button {
+  color: inherit;
+  background: #202b3c;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  padding: 10px 15px;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+}
+button:hover,
+.active {
+  background: #36465d !important;
+}
+header,
+aside,
+footer,
+section,
+.message {
+  position: absolute;
+  background: #0d1522f5;
+  border: 1px solid #344155;
+  border-radius: 12px;
+  box-shadow: 0 12px 44px #0004;
+}
+header,
+footer {
+  left: 2%;
+  right: 2%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 14px;
+}
+header {
+  top: 16px;
+}
+header strong {
+  font-size: 17px;
+  font-style: italic;
+  margin-right: auto;
+}
+aside {
+  left: 2%;
+  top: 92px;
+  width: 206px;
+  max-height: calc(100% - 224px);
+  overflow: auto;
+  padding: 5px;
+  scrollbar-width: thin;
+}
+.line,
+.split,
+.buttons,
+.bar,
+.speed {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.line {
+  width: 100%;
+  background: transparent;
+  padding: 8px;
+  font-size: 12px;
+  gap: 10px;
+}
+.line b {
+  padding-left: 8px;
+}
+.line small {
+  width: 15px;
+  color: #93a6c0;
+}
+.line span {
+  margin-left: auto;
+}
+.line em {
+  font-style: normal;
+}
+.title,
+label,
+small,
+.split,
+.bar {
+  font-size: 10px;
+  color: #a9b9cf;
+  letter-spacing: 0.08em;
+}
+section {
+  right: 2%;
+  bottom: 128px;
+  width: 254px;
+  padding: 16px;
+  color: #a9b9cf;
+}
+section strong {
+  color: white;
+  font-size: 20px;
+}
+.speed strong {
+  font-size: 52px;
+  font-style: italic;
+}
+.speed b {
+  font-size: 30px;
+  color: white;
+  background: #253248;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+.split,
+.bar {
+  margin-top: 13px;
+}
+.bar > div {
+  background: #273548;
+  width: 62%;
+}
+.bar div {
+  height: 6px;
+  border-radius: 3px;
+}
+.message {
+  left: 50%;
+  top: 94px;
+  transform: translateX(-50%);
+  padding: 12px 18px;
+  max-width: 47%;
+  color: #ffd33e;
+}
+footer {
+  bottom: 16px;
+  flex-direction: column;
+  gap: 9px;
+}
+.timeline,
+.buttons {
+  width: 100%;
+  position: relative;
+}
+.timeline {
+  height: 30px;
+}
+input {
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  margin: 0;
+  position: absolute;
+  bottom: 2px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+input::-webkit-slider-thumb {
+  appearance: none;
+  border-radius: 50%;
+  background: white;
+  width: 14px;
+  height: 14px;
+}
+.marker {
+  position: absolute;
+  top: 0;
+  width: 5px;
+  height: 12px;
+  padding: 0;
+  background: #95abc9;
+}
+.flag,
+.buttons small {
+  color: #ffd33e;
+}
+.marker.flag {
+  background: #ffd33e;
+}
+.pit {
+  background: #b783ff;
+}
+.buttons small b {
+  color: #b783ff;
+}
+.buttons {
+  justify-content: flex-start;
+  gap: 8px;
+}
+.buttons span {
+  margin-left: 10px;
+}
+.buttons small {
+  margin-left: auto;
+}
+.play {
+  background: #ed3447;
+  width: 106px;
+}
+article {
+  padding: 12vh 10vw;
+  overflow: auto;
+}
+article label,
+h1 span {
+  color: #ff4958;
+}
+h1 {
+  font-size: clamp(42px, 7vw, 104px);
+  letter-spacing: -0.06em;
+  font-style: italic;
+  margin: 18px 0 48px;
+}
+article button {
+  display: block;
+  text-align: left;
+  margin: 14px 0;
+  width: min(600px, 100%);
+  padding: 24px;
+  border-left: 4px solid #ed3447;
+}
+h2 {
+  margin: 12px 0 0;
+}
+@media (max-width: 950px) {
+  .weather,
+  .buttons small {
+    display: none;
+  }
+  header {
+    gap: 8px;
+  }
+  aside {
+    width: 166px;
+  }
+  .line {
+    gap: 4px;
+    padding: 6px;
+  }
+  section {
+    transform: scale(0.78);
+    transform-origin: right bottom;
+  }
+}
+@media (max-width: 650px) {
+  header strong {
+    display: none;
+  }
+  header {
+    font-size: 10px;
+    justify-content: space-between;
+  }
+  button {
+    padding: 9px 7px;
+  }
+  aside {
+    max-height: 32vh;
+    top: 80px;
+  }
+  section {
+    transform: scale(0.65);
+  }
+  .buttons {
+    font-size: 11px;
+  }
+  .message {
+    left: auto;
+    right: 2%;
+    transform: none;
+  }
+}

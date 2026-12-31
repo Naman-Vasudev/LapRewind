@@ -1,0 +1,92 @@
+.publicHub .creditGrid .contactCard {
+  grid-column: 1 / -1;
+  border-left: 3px solid #ff4935;
+}
+.publicHub .contactCard p {
+  max-width: 72ch;
+}
+.publicHub .aboutPanel {
+  margin: clamp(20px, 4vw, 34px) auto;
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.publicHub .aboutPanel h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4.4vw, 3.375rem);
+  font-style: normal;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+.publicHub .aboutPanel h2 {
+  margin: 0;
+  font-size: 1.45rem;
+  line-height: 1.25;
+}
+.publicHub .aboutPanel p {
+  margin: 0.7rem 0 0;
+  color: #d3d3db;
+  font-weight: 400;
+}
+.publicHub .aboutPanel .aboutLead {
+  max-width: 72ch;
+  font-size: 1.15rem;
+}
+.publicHub .creditGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 1.6rem 0;
+  align-items: start;
+}
+.publicHub .creditGrid > div {
+  min-height: 100%;
+  padding: clamp(18px, 2.5vw, 28px);
+  border: 1px solid #383840;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #222229, #19191e);
+}
+.publicHub .aboutPanel a,
+.publicHub .aboutPanel summary {
+  color: #ff8d7f;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.publicHub .aboutPanel :is(a, summary):hover {
+  color: white;
+}
+.publicHub .aboutPanel :is(a, summary):focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+.publicHub .noticeLinks,
+.publicHub .compoundKey {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.publicHub .compoundKey li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.92rem;
+}
+.publicHub .compoundKey i {
+  width: 1rem;
+  height: 1rem;
+  border: 3px solid;
+  border-radius: 50%;
+}
+.publicHub .aboutPanel details {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+@media (max-width: 740px) {
+  .publicHub .creditGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

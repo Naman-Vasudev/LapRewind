@@ -1,0 +1,211 @@
+.gridStart,
+.finishScreen {
+  position: fixed;
+  inset: 0;
+  background: #060911bf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 25;
+  gap: 26px;
+}
+.gridStart small,
+.resultTitle small {
+  letter-spacing: 0.21em;
+  font-size: 14px;
+  color: #ff5749;
+}
+.gantry {
+  display: flex;
+  gap: 1.45vw;
+  background: linear-gradient(
+    transparent 33%,
+    #545966 34% 41%,
+    transparent 42%
+  );
+  padding: 0 4vw;
+}
+.gantry div {
+  display: grid;
+  gap: 9px;
+  padding: 12px;
+  background: #101116;
+  border: 2px solid #42434a;
+  border-radius: 12px;
+}
+.gantry i {
+  width: clamp(23px, 4.4vw, 68px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #282a30;
+  box-shadow: 0 0 0 4px #06080c;
+}
+.gantry .lit i {
+  background: radial-gradient(#ff8571, #ff2115 57%, #c30101);
+  box-shadow: 0 0 23px #ff1818ba;
+}
+.goText,
+.skipResults {
+  position: fixed;
+  z-index: 10;
+  top: 145px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #e83229;
+  color: white;
+  padding: 10px 19px;
+  border-radius: 7px;
+  font:
+    bold italic 18px "Titillium Web",
+    sans-serif;
+  white-space: nowrap;
+}
+.skipResults {
+  top: auto;
+  bottom: 177px;
+  font-size: 15px;
+}
+.finishCard {
+  background: #101219;
+  border: 1px solid #383a48;
+  border-radius: 16px;
+  width: min(94vw, 830px);
+  max-height: 92dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 15px 80px #0009;
+}
+.raceStripe {
+  height: 10px;
+  flex: none;
+  background: repeating-conic-gradient(#e6e7eb 0 25%, #14141b 0 50%) 0 0/20px
+    20px;
+}
+.resultTitle,
+.resultButtons {
+  padding: 16px 24px;
+}
+.resultTitle h1 {
+  font-size: clamp(20px, 3vw, 32px);
+  margin: 0;
+  font-style: italic;
+}
+.finishTable {
+  overflow: auto;
+}
+.finishTable table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+.finishTable th {
+  position: sticky;
+  top: 0;
+  background: #242834;
+  color: #c5c9d2;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+.finishTable th,
+.finishTable td {
+  padding: 7px 16px;
+}
+.finishTable td {
+  border-bottom: 1px solid #282b37;
+  font-size: 15px;
+}
+.finishTable b {
+  padding-left: 10px;
+}
+.finishTable tbody tr:first-child {
+  background: #373021;
+  color: #ffdb79;
+}
+.resultButtons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+.resultButtons button:last-child {
+  background: #e83229;
+}
+@media (max-width: 600px) {
+  .finishTable :is(th, td):nth-child(3) {
+    display: none;
+  }
+  .finishTable :is(th, td) {
+    padding: 7px;
+  }
+  .resultButtons {
+    padding: 10px;
+  }
+  .resultButtons button {
+    padding: 9px;
+  }
+}
+
+.resultTabs {
+  display: flex;
+  gap: 18px;
+  padding: 0 22px;
+  border-bottom: 1px solid #333948;
+}
+.resultTabs button {
+  background: transparent;
+  border-radius: 0;
+  padding: 6px 6px 10px;
+  font-size: 14px;
+  color: #b1b8c4;
+  border-bottom: 3px solid transparent;
+}
+.resultTabs button[aria-pressed="true"] {
+  color: white;
+  border-color: #ff4137;
+}
+.standingRank {
+  display: inline-block;
+  min-width: 2ch;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.champTable sub {
+  display: inline-block;
+  font-size: 11px;
+  vertical-align: sub;
+  font-weight: 700;
+  margin-left: 4px;
+  min-width: 3ch;
+}
+.champTable .gained {
+  color: #4beca7;
+}
+.champTable .lost {
+  color: #ff6370;
+}
+.champTable .steady {
+  color: #9ba5b8;
+}
+.champTable :is(td, th):nth-last-child(-n + 3) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.noStandings {
+  padding: 24px;
+}
+.resultButtons {
+  flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+  .champTable :is(td, th):nth-child(3):nth-last-child(3) {
+    display: table-cell;
+  }
+  .champTable :is(td, th):nth-last-child(2) {
+    display: none;
+  }
+  .resultButtons button {
+    font-size: 12px;
+  }
+}
